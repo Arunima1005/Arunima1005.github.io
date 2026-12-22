@@ -11,7 +11,7 @@ a{color:var(--green);text-underline-offset:.2em}
 code{font-family:"JetBrains Mono",ui-monospace,monospace}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .hero,main>section,footer{padding:clamp(48px,7vw,104px) max(5vw,16px,calc((100vw - 1240px)/2))}
-main>section>h2,footer h2{font-size:clamp(36px,5.4vw,64px);text-transform:uppercase;margin-bottom:.8em}
+main>section>h2,footer h2{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;font-size:clamp(24px,3vw,34px);letter-spacing:.02em;text-transform:uppercase;color:var(--ink);margin-bottom:1.2em}
 .pr{color:var(--orange);margin-right:.1em}
 .eyebrow{display:flex;align-items:center;gap:10px;color:var(--orange);font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.2em;margin:0 0 12px}
 .si{width:22px;height:22px;flex:none}
@@ -25,7 +25,7 @@ nav a:hover{text-decoration:underline}
 h1{font-size:clamp(46px,7.8vw,108px);line-height:.95;text-transform:uppercase;letter-spacing:-.03em}
 .title{margin-bottom:clamp(32px,4vw,56px)}
 .tagline{font-size:clamp(20px,2.2vw,28px);color:var(--soft);margin:.5em 0 0}
-.intro p{font-size:18px;margin-bottom:1em;max-width:36em}
+.intro p{margin-bottom:1em;max-width:40em}
 .links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
 .links a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
 .links .main{background:var(--orange);color:#070a08;padding:0 22px;text-decoration:none;border-radius:4px}
@@ -61,7 +61,12 @@ article h3{font-size:clamp(28px,3.2vw,38px)}
 article ul{padding-left:1.1em;margin:0 0 1em}
 article li{margin-bottom:.35em}
 article a{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
-.tech{color:var(--soft);margin:.4em 0 1em}
+/* Skills used: small green tags */
+.tech{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:.7em 0 1.1em}
+.tech li{margin:0;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13.5px;line-height:1.4;color:var(--green);background:#0c1a14;border:1px solid #2a5541;border-radius:3px;padding:4px 10px}
+/* Every description: same font, size and color */
+.intro>p:not(.links),#projects article div>p,#projects article ul:not(.tech),.time p:not(.when),.study p:not(.when),dd,footer>p:not(.links):not(.eyebrow){font-family:"JetBrains Mono",ui-monospace,monospace;font-size:15.5px;line-height:1.7;color:#b9cabf}
+#projects .lead{font-size:17px;color:var(--ink)}
 figure{margin:0}
 .yt{width:100%}
 .yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#0f1612}
@@ -85,13 +90,12 @@ figcaption span::before{content:"";display:inline-block;width:12px;height:12px;b
 .time .when{font-size:14px;text-transform:uppercase;letter-spacing:.14em;margin:0 0 6px}
 .time h3{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin-bottom:4px}
 .time p{margin:0;max-width:48em}
-.time .role{color:var(--soft);margin-bottom:10px}
+.time p.role{color:var(--green);margin-bottom:10px}
 .clients{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.clients li{background:var(--pale);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
-.clients li:last-child:nth-child(odd){grid-column:1/-1}
+.clients>li{background:var(--pale);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+.clients>li:last-child:nth-child(odd){grid-column:1/-1}
 .clients h4{font-size:18px;line-height:1.2;margin:0 0 4px}
-.clients .stack{color:var(--green);font-size:15px;margin-bottom:8px}
-.clients p{font-size:16px}
+.clients .tech{margin:.5em 0 .7em}
 
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,64px);margin:0}
 dt{font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.14em;color:var(--orange);margin-bottom:8px}
@@ -105,7 +109,6 @@ dd{margin:0}
 
 footer{border-top:1px solid var(--line)}
 footer h2{margin-bottom:.4em}
-footer p{font-size:18px}
 h3 .repo{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;vertical-align:middle;color:var(--soft)}
 h3 .repo:hover,h3 .repo:focus-visible{color:var(--green)}
 h3 .repo .gh{width:26px;height:26px;margin:0}
