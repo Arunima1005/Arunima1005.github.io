@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arunima Chowdhury</title>
+<meta name="claude:search" content="Personal portfolio website of a software engineer. The first screen has an interactive demo of constrained decoding, where visitors step through how a language model is limited to allowed tokens. Below are five coding projects with videos and links, a work timeline, skills, certificates and contact links. Soft sky blue and white with strong blue and coral accents.">
+<meta name="description" content="Software engineer in the Netherlands. Python, C, SQL and LLM projects, with 8+ years in enterprise insurance systems.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <nav aria-label="Main">
+    <a class="home" href="#top">Arunima Chowdhury</a>
+    <div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="split">
+    <div class="intro">
+      <h1>Software engineer, from Oracle databases to language models</h1>
+      <p>I’m Arunima, a software engineer in Nieuwegein. I worked at Tata Consultancy Services for 8+ years, building and supporting insurance systems for our clients AIG, MetLife and AXA. I was a lead developer and a team lead, and used Java, Oracle, SQL and Pega.</p>
+      <p>In 2025 I evaluated AI-generated code as a freelancer. Now I study at Codam in Amsterdam, part of the 42 Network, where I build Python, C and LLM projects.</p>
+      <p class="links"><a class="main" href="#projects">See my projects</a><a href="#contact">Contact me</a></p>
+    </div>
+    <section class="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">How Call Me Maybe picks each token</h2>
+      <div id="prompts" role="group" aria-label="Choose a prompt"></div>
+      <ol id="states" aria-label="State machine"></ol>
+      <ul id="tokens" aria-label="Candidate tokens"></ul>
+      <p id="note"></p>
+      <pre><code id="output"></code></pre>
+      <div class="controls"><button type="button" id="next">Next token</button><button type="button" id="play">Play</button></div>
+      <noscript>Turn on JavaScript to step through the demo.</noscript>
+      <p class="small">Simplified: the scores are made up. The rules work like the ones in the project.</p>
+    </section>
+  </div>
+</header>
+<main>
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <figure><video controls muted loop playsinline preload="metadata" poster="media/call-me-maybe.jpg" width="900" height="534"><source src="media/call-me-maybe.mp4" type="video/mp4"></video><figcaption>A real run over 11 prompts, with the waiting time shortened</figcaption></figure>
+      <div>
+        <h3>Call Me Maybe</h3>
+        <p class="tech">Python, Pydantic, Hugging Face models</p>
+        <p>Turns plain English into valid JSON function calls, using small language models that run locally.</p>
+        <ul><li>A state machine decides which tokens are allowed at each step.</li><li>Token caching makes generation faster.</li><li>Works with several models, such as Qwen3-0.6B.</li></ul>
+        <a href="https://github.com/Arunima1005/call_me_maybe">Call Me Maybe on GitHub</a>
+      </div>
+    </article>
+    <article class="flip">
+      <figure><video controls muted loop playsinline preload="metadata" poster="media/fly-in.jpg" width="960" height="680"><source src="media/fly-in.mp4" type="video/mp4"></video><figcaption>8 drones crossing the “maze nightmare” map in 13 turns</figcaption></figure>
+      <div>
+        <h3>Fly-in</h3>
+        <p class="tech">Python, Pydantic, pygame, pytest</p>
+        <p>Routes a fleet of drones through a network where every zone and connection has a limit.</p>
+        <ul><li>Dijkstra pathfinding and scheduling written from scratch.</li><li>Spreads drones over equally short routes.</li><li>Takes 25 drones through the hardest map in 43 turns.</li></ul>
+        <a href="https://github.com/Arunima1005/fly-in">Fly-in on GitHub</a>
+      </div>
+    </article>
+    <article>
+      <figure class="chart"><svg viewBox="0 0 600 268" role="img" aria-label="Timeline of five coder threads over 4.6 seconds. Neighbours never compile at the same time.">
+<text x="0" y="34">Coder 1</text>
+<rect class="com" x="66.0" y="14" width="22.2" height="30"/>
+<rect class="deb" x="89.3" y="14" width="22.2" height="30"/>
+<rect class="ref" x="112.5" y="14" width="22.2" height="30"/>
+<rect class="com" x="135.7" y="14" width="22.2" height="30"/>
+<rect class="deb" x="158.9" y="14" width="22.2" height="30"/>
+<rect class="ref" x="182.2" y="14" width="22.2" height="30"/>
+<rect class="com" x="205.4" y="14" width="22.2" height="30"/>
+<rect class="deb" x="228.6" y="14" width="22.2" height="30"/>
+<rect class="ref" x="251.8" y="14" width="22.2" height="30"/>
+<rect class="com" x="275.0" y="14" width="22.2" height="30"/>
+<rect class="deb" x="298.3" y="14" width="22.2" height="30"/>
+<rect class="ref" x="321.5" y="14" width="22.2" height="30"/>
+<rect class="com" x="344.7" y="14" width="22.2" height="30"/>
+<rect class="deb" x="367.8" y="14" width="22.2" height="30"/>
+<rect class="ref" x="391.0" y="14" width="22.2" height="30"/>
+<rect class="com" x="414.2" y="14" width="22.2" height="30"/>
+<rect class="deb" x="437.4" y="14" width="22.2" height="30"/>
+<rect class="ref" x="460.6" y="14" width="22.2" height="30"/>
+<rect class="com" x="483.9" y="14" width="22.2" height="30"/>
+<rect class="deb" x="507.1" y="14" width="22.2" height="30"/>
+<rect class="ref" x="530.3" y="14" width="22.2" height="30"/>
+<text x="0" y="78">Coder 2</text>
+<rect class="com" x="89.3" y="58" width="22.2" height="30"/>
+<rect class="deb" x="112.5" y="58" width="22.2" height="30"/>
+<rect class="ref" x="135.7" y="58" width="22.2" height="30"/>
+<rect class="com" x="159.0" y="58" width="22.2" height="30"/>
+<rect class="deb" x="182.2" y="58" width="22.2" height="30"/>
+<rect class="ref" x="205.4" y="58" width="22.2" height="30"/>
+<rect class="com" x="228.6" y="58" width="22.2" height="30"/>
+<rect class="deb" x="251.9" y="58" width="22.2" height="30"/>
+<rect class="ref" x="275.1" y="58" width="22.2" height="30"/>
+<rect class="com" x="298.3" y="58" width="22.2" height="30"/>
+<rect class="deb" x="321.5" y="58" width="22.2" height="30"/>
+<rect class="ref" x="344.7" y="58" width="22.2" height="30"/>
+<rect class="com" x="367.8" y="58" width="22.2" height="30"/>
+<rect class="deb" x="391.2" y="58" width="22.2" height="30"/>
+<rect class="ref" x="414.3" y="58" width="22.2" height="30"/>
+<rect class="com" x="437.5" y="58" width="22.2" height="30"/>
+<rect class="deb" x="460.7" y="58" width="22.2" height="30"/>
+<rect class="ref" x="483.9" y="58" width="22.2" height="30"/>
+<rect class="com" x="507.2" y="58" width="22.2" height="30"/>
+<rect class="deb" x="530.4" y="58" width="22.2" height="30"/>
+<rect class="ref" x="553.6" y="58" width="22.2" height="30"/>
+<text x="0" y="122">Coder 3</text>
+<rect class="com" x="66.0" y="102" width="22.2" height="30"/>
+<rect class="deb" x="89.3" y="102" width="22.2" height="30"/>
+<rect class="ref" x="112.5" y="102" width="22.2" height="30"/>
+<rect class="com" x="135.7" y="102" width="22.2" height="30"/>
+<rect class="deb" x="158.9" y="102" width="22.2" height="30"/>
+<rect class="ref" x="182.2" y="102" width="22.2" height="30"/>
+<rect class="com" x="205.4" y="102" width="22.2" height="30"/>
+<rect class="deb" x="228.6" y="102" width="22.2" height="30"/>
+<rect class="ref" x="251.9" y="102" width="22.2" height="30"/>
+<rect class="com" x="275.1" y="102" width="22.2" height="30"/>
+<rect class="deb" x="298.3" y="102" width="22.2" height="30"/>
+<rect class="ref" x="321.5" y="102" width="22.2" height="30"/>
+<rect class="com" x="344.7" y="102" width="22.2" height="30"/>
+<rect class="deb" x="367.8" y="102" width="22.2" height="30"/>
+<rect class="ref" x="391.2" y="102" width="22.2" height="30"/>
+<rect class="com" x="414.3" y="102" width="22.2" height="30"/>
+<rect class="deb" x="437.5" y="102" width="22.2" height="30"/>
+<rect class="ref" x="460.7" y="102" width="22.2" height="30"/>
+<rect class="com" x="483.9" y="102" width="22.2" height="30"/>
+<rect class="deb" x="507.1" y="102" width="22.2" height="30"/>
+<rect class="ref" x="530.4" y="102" width="22.2" height="30"/>
+<text x="0" y="166">Coder 4</text>
+<rect class="com" x="112.5" y="146" width="22.2" height="30"/>
+<rect class="deb" x="135.7" y="146" width="22.2" height="30"/>
+<rect class="ref" x="159.0" y="146" width="22.2" height="30"/>
+<rect class="com" x="182.2" y="146" width="22.2" height="30"/>
+<rect class="deb" x="205.4" y="146" width="22.2" height="30"/>
+<rect class="ref" x="228.6" y="146" width="22.2" height="30"/>
+<rect class="com" x="251.9" y="146" width="22.2" height="30"/>
+<rect class="deb" x="275.1" y="146" width="22.2" height="30"/>
+<rect class="ref" x="298.3" y="146" width="22.2" height="30"/>
+<rect class="com" x="321.5" y="146" width="22.2" height="30"/>
+<rect class="deb" x="344.7" y="146" width="22.2" height="30"/>
+<rect class="ref" x="367.8" y="146" width="22.2" height="30"/>
+<rect class="com" x="391.2" y="146" width="22.2" height="30"/>
+<rect class="deb" x="414.3" y="146" width="22.2" height="30"/>
+<rect class="ref" x="437.5" y="146" width="22.2" height="30"/>
+<rect class="com" x="460.7" y="146" width="22.2" height="30"/>
+<rect class="deb" x="483.9" y="146" width="22.2" height="30"/>
+<rect class="ref" x="507.2" y="146" width="22.2" height="30"/>
+<rect class="com" x="530.4" y="146" width="22.2" height="30"/>
+<rect class="deb" x="553.6" y="146" width="22.2" height="30"/>
+<rect class="ref" x="576.8" y="146" width="22.2" height="30"/>
+<text x="0" y="210">Coder 5</text>
+<rect class="com" x="89.3" y="190" width="22.2" height="30"/>
+<rect class="deb" x="112.5" y="190" width="22.2" height="30"/>
+<rect class="ref" x="135.7" y="190" width="22.2" height="30"/>
+<rect class="com" x="159.0" y="190" width="22.2" height="30"/>
+<rect class="deb" x="182.2" y="190" width="22.2" height="30"/>
+<rect class="ref" x="205.4" y="190" width="22.2" height="30"/>
+<rect class="com" x="228.6" y="190" width="22.2" height="30"/>
+<rect class="deb" x="251.9" y="190" width="22.2" height="30"/>
+<rect class="ref" x="275.1" y="190" width="22.2" height="30"/>
+<rect class="com" x="298.3" y="190" width="22.2" height="30"/>
+<rect class="deb" x="321.5" y="190" width="22.2" height="30"/>
+<rect class="ref" x="344.7" y="190" width="22.2" height="30"/>
+<rect class="com" x="367.8" y="190" width="22.2" height="30"/>
+<rect class="deb" x="391.2" y="190" width="22.2" height="30"/>
+<rect class="ref" x="414.3" y="190" width="22.2" height="30"/>
+<rect class="com" x="437.5" y="190" width="22.2" height="30"/>
+<rect class="deb" x="460.7" y="190" width="22.2" height="30"/>
+<rect class="ref" x="483.9" y="190" width="22.2" height="30"/>
+<rect class="com" x="507.1" y="190" width="22.2" height="30"/>
+<rect class="deb" x="530.4" y="190" width="22.2" height="30"/>
+<rect class="ref" x="553.6" y="190" width="22.2" height="30"/>
+<text x="66" y="252" class="t">0 s</text>
+<text x="182" y="252" class="t">1 s</text>
+<text x="298" y="252" class="t">2 s</text>
+<text x="414" y="252" class="t">3 s</text>
+<text x="530" y="252" class="t">4 s</text>
+</svg>
+<figcaption><span class="com">Compiling</span><span class="deb">Debugging</span><span class="ref">Refactoring</span> From a real run with 5 threads</figcaption></figure>
+      <div>
+        <h3>Codexion</h3>
+        <p class="tech">C, POSIX threads</p>
+        <p>Coders share USB dongles and need two at once to compile. Each coder is a thread, so neighbours have to wait for each other.</p>
+        <ul><li>FIFO and earliest-deadline-first scheduling on my own priority queue.</li><li>A coder gets both dongles or none, which prevents deadlock.</li><li>Checked with Valgrind and ThreadSanitizer.</li></ul>
+        <a href="https://github.com/Arunima1005/codexion">Codexion on GitHub</a>
+      </div>
+    </article>
+    <div class="pair">
+      <article class="maze">
+        <figure><video controls muted loop playsinline preload="metadata" poster="media/a-maze-ing.jpg" width="532" height="424"><source src="media/a-maze-ing.mp4" type="video/mp4"></video></figure>
+        <h3>A-Maze-ing</h3>
+        <p class="tech">Python, pytest, team of 2</p>
+        <p>Generates mazes in the terminal and finds the shortest way out. I built the depth-first search generator, the solver and the menu options.</p>
+        <a href="https://github.com/Arunima1005/A-Maze-ing">A-Maze-ing on GitHub</a>
+      </article>
+      <article class="cobra">
+        <h3>Agent-Cobra</h3>
+        <p class="tech">Python, GitHub Actions, Ollama, hackathon team</p>
+        <p class="lead">An AI agent that reviews GitHub pull requests with a local model.</p>
+        <p>We built it at the Agentware Hackathon in November 2026. My part:</p>
+        <ul><li>An audit log that records every review and can replay it.</li><li>Automated tests on every pull request.</li></ul>
+        <a href="https://github.com/shoffman010/Agent-Cobra">Agent-Cobra on GitHub</a>
+      </article>
+    </div>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="time">
+      <li class="now"><div><h3>G2i</h3><p>Software and prompt engineer, freelance</p></div><div class="bar" style="--a:94.4%;--w:5.6%" aria-hidden="true"><i></i></div><div><p class="when">Jan to Dec 2025</p><p>Evaluated AI-generated code for RLHF projects. Wrote Python solutions and test cases.</p></div></li>
+      <li class="break"><div><h3>Career break</h3><p>Relocation and family</p></div><div class="bar" style="--a:50.7%;--w:43.8%" aria-hidden="true"><i></i></div><div><p class="when">Feb 2017 to Dec 2024</p><p>Moved to Switzerland, then the Netherlands. Studied one semester in Bern and earned certificates in Azure, Python, German and Dutch.</p></div></li>
+      <li class="tcs"><div><h3>AIG, risk assessment platform</h3><p>Client project at Tata Consultancy Services</p></div><div class="bar" style="--a:45.8%;--w:4.8%" aria-hidden="true"><i></i></div><div><p class="when">Apr 2016 to Feb 2017</p><p>Pega PRPC and Oracle 11g. Built UI and business rules, designed the database and supported the live application.</p></div></li>
+      <li class="tcs"><div><h3>AIG, TeamConnect Legal</h3><p>Client project at Tata Consultancy Services</p></div><div class="bar" style="--a:28.2%;--w:17.6%" aria-hidden="true"><i></i></div><div><p class="when">Feb 2013 to Mar 2016</p><p>TeamConnect and Oracle 11g. Lead developer and L3 support for a legal workflow system.</p></div></li>
+      <li class="tcs"><div><h3>MetLife, CLAS Actuarial</h3><p>Client project at Tata Consultancy Services</p></div><div class="bar" style="--a:25.4%;--w:2.8%" aria-hidden="true"><i></i></div><div><p class="when">Aug 2012 to Jan 2013</p><p>SQL and Oracle 11g. Tuned queries and database design.</p></div></li>
+      <li class="tcs"><div><h3>AXA Belgium, re-engineering</h3><p>Client project at Tata Consultancy Services</p></div><div class="bar" style="--a:22.7%;--w:2.8%" aria-hidden="true"><i></i></div><div><p class="when">Feb to Jul 2012</p><p>Java. Team lead for refactoring business logic, working directly with the client.</p></div></li>
+      <li class="tcs"><div><h3>AIG, SunAmerica</h3><p>Client project at Tata Consultancy Services</p></div><div class="bar" style="--a:3.2%;--w:19.4%" aria-hidden="true"><i></i></div><div><p class="when">Aug 2008 to Feb 2012</p><p>Java and Oracle. Helped replace a mainframe application with a new Java system, and migrated its data.</p></div></li>
+    </ol>
+    <p class="years" aria-hidden="true"><span>2008</span><span>2026</span></p>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <ol class="study">
+      <li class="current"><p class="when">Mar 2026 to now</p><h3>Software Engineering</h3><p>Codam Coding College, Amsterdam, part of the 42 Network</p><p>Project-based study in C and Python, where students review each other’s work.</p></li>
+      <li><p class="when">2020</p><h3>Master’s in Computer Science, not completed</h3><p>University of Bern</p><p>One semester with credits earned.</p></li>
+      <li><p class="when">2006 to 2008</p><h3>Master of Technology in IT</h3><p>University of Calcutta</p></li>
+      <li><p class="when">2002 to 2006</p><h3>Bachelor of Technology in IT</h3><p>RCC Institute of Information Technology, Kolkata</p></li>
+    </ol>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <div><dt>Programming</dt><dd>Python, C, SQL, PL/SQL, JavaScript, shell scripting, Java (until 2013)</dd></div>
+      <div><dt>AI</dt><dd>LLM function calling, constrained decoding, state machines, Hugging Face</dd></div>
+      <div><dt>Tools</dt><dd>Git, GitHub Actions, pytest, Pydantic, flake8, mypy, Linux</dd></div>
+      <div><dt>Databases and platforms</dt><dd>Oracle, database design, SQL tuning, data migration, Pega PRPC, TeamConnect</dd></div>
+      <div><dt>Languages</dt><dd>Bengali (native), English (fluent), Hindi, German (B1), Dutch (A2)</dd></div>
+      <div><dt>Certificates</dt><dd>PCEP Python 2023, Azure Administrator 2021, ISTQB Tester 2017, Oracle PL/SQL 2011, Java SCJP 2009</dd></div>
+    </dl>
+  </section>
+</main>
+<footer id="contact">
+  <h2>Looking for a software engineer?</h2>
+  <p>I’m open to software, AI, data engineering, backend and frontend roles in the Netherlands.</p>
+  <p class="mail"><a href="mailto:chowdhury.arunima@gmail.com">chowdhury.arunima@gmail.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/arunima-chowdhury-profile/">LinkedIn</a><a href="https://github.com/Arunima1005">GitHub</a></p>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
