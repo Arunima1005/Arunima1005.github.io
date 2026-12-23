@@ -202,8 +202,9 @@
         <h3><svg class="project-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-agent"/></svg>Agent-Cobra <a class="repo" href="https://github.com/shoffman010/Agent-Cobra" aria-label="Agent-Cobra on GitHub" title="Agent-Cobra on GitHub"><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><use href="#github"/></svg></a></h3>
         <ul class="tech"><li>Python</li><li>GitHub Actions</li><li>Ollama</li></ul>
         <p class="lead">An AI agent that reviews GitHub pull requests with a local model.</p>
+        <p><strong>Example run:</strong> a pull request opens. The agent reads the diff and the code around it, flags risky changes and leaves line comments. Fixed rules then decide if it can merge or needs a human.</p>
         <p>We built it at the Agentware Hackathon in November 2026. My part:</p>
-        <ul><li>An audit log that records every review and can replay it.</li><li>Automated tests on every pull request.</li></ul>
+        <ul><li>Finding the diff and the code it depends on, such as imports, helper functions and callers (with a teammate).</li><li>An audit log that records every review and can replay it.</li><li>Automated tests on every pull request.</li></ul>
       </div>
     </article>
   </section>
